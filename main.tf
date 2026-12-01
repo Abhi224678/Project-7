@@ -3,5 +3,5 @@ terraform {
 }
 
 output "project_name" {
-  value = "Project 7 - Terraform CI Validation"
+  value = "Project 7 - Terraform CI Validation Raunak"
 }
